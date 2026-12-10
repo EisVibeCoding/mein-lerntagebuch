@@ -1,4 +1,6 @@
 {
   // Lange Zeilen sind in einem Tagebuch okay.
-  "MD013": false
+  "MD013": false,
+  // Die README braucht keine Überschrift am Anfang: GitHub Pages zeigt den Titel schon in der Seitenleiste.
+  "MD041": false
 }

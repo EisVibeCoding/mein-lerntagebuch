@@ -1,5 +1,3 @@
-# Mein Lerntagebuch
-
 Ein 7-Tage-Entwicklertagebuch aus meinem Kurs **Vibe Coding** von Digitale Leute.
 
 Jeden Tag schreibe ich einen kurzen Eintrag mit drei Fragen:
