@@ -12,10 +12,10 @@ Jeden Tag schreibe ich einen kurzen Eintrag mit drei Fragen:
 
 | Tag | Thema |
 | --- | --- |
-| [Tag 1](tag1.md) | Surf-Forecast-App: API-Limit und Caching |
-| Tag 2 | folgt |
-| Tag 3 | folgt |
-| Tag 4 | folgt |
-| Tag 5 | folgt |
-| Tag 6 | folgt |
-| Tag 7 | folgt |
+| [Tag 1](tag1.md) | Surf-Forecast-App: Projekt anlegen und API-Limit |
+| [Tag 2](tag2.md) | Die richtige Wetter-API finden |
+| [Tag 3](tag3.md) | Fehlermeldungen beim Starten |
+| [Tag 4](tag4.md) | Git und GitHub einrichten |
+| [Tag 5](tag5.md) | Branch und Pull Request |
+| [Tag 6](tag6.md) | Automatisch prüfen und veröffentlichen |
+| [Tag 7](tag7.md) | Rückblick und dranbleiben |
