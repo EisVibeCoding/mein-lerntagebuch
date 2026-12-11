@@ -1,5 +1,7 @@
 # Tag 2 – Die richtige Wetter-API finden
 
+**Datum:** 11.12.2026
+
 Bevor die Surf-App Daten anzeigen konnte, musste ich erst eine passende Datenquelle finden.
 
 ## Was habe ich gelernt?
