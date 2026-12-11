@@ -1,5 +1,7 @@
 # Tag 1 – Surf-Forecast-App: Projekt anlegen und API-Limit
 
+**Datum:** 10.12.2026
+
 Ich habe mit Claude Code eine Next.js-App gebaut, die einen Surf-Forecast anzeigt:
 Wellen, Swell, Wind, Wasser- und Lufttemperatur, Gezeiten und eine 3-Tage-Vorschau.
 Die Daten kommen von der Stormglass-API.
