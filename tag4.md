@@ -1,5 +1,7 @@
 # Tag 4 – Git und GitHub einrichten
 
+**Datum:** 13.12.2026
+
 Für mein Lerntagebuch brauchte ich ein eigenes Repository auf GitHub.
 
 ## Was habe ich gelernt?
