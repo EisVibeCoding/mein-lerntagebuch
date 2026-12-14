@@ -1,5 +1,7 @@
 # Tag 3 – Fehlermeldungen beim Starten der App
 
+**Datum:** 12.12.2026
+
 Heute ging es darum, die App überhaupt zum Laufen zu bringen.
 
 ## Was habe ich gelernt?
