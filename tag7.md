@@ -1,5 +1,7 @@
 # Tag 7 – Rückblick und dranbleiben
 
+**Datum:** 16.12.2026
+
 Zum Abschluss habe ich aufgeräumt und auf die Woche zurückgeschaut.
 
 ## Was habe ich gelernt?
