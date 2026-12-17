@@ -1,5 +1,7 @@
 # Tag 6 – Automatisch prüfen und veröffentlichen
 
+**Datum:** 15.12.2026
+
 Als Bonus habe ich mein Lerntagebuch automatisch prüfen lassen und als Webseite veröffentlicht.
 
 ## Was habe ich gelernt?
